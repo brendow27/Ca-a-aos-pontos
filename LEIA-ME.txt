@@ -1,23 +1,18 @@
-# Caça aos Pontos — PWA Android
+CAÇA AOS PONTOS — INSTALAÇÃO E USO
 
-## O que está incluído
-- Aplicação web instalável (PWA), com interface adaptada ao celular.
-- Banco de dados local IndexedDB: produtos, clientes, vendas, pagamentos, despesas, metas e resgates.
-- Funcionamento offline após a primeira abertura online e cache dos arquivos do app.
-- Exportação e restauração de backup JSON.
+1. Extraia o ZIP.
+2. Envie os cinco arquivos para a raiz do seu repositório GitHub Pages, substituindo os antigos.
+3. Abra o endereço publicado no Chrome Android.
+4. No menu ⋮ do Chrome, escolha "Adicionar à tela inicial" ou "Instalar app".
+5. Cadastre primeiro seus produtos e clientes.
+6. Em Ajustes, informe sua chave Pix e o nome do titular.
+7. Faça backup regularmente em Ajustes > Backup e restauração.
 
-## Como instalar no Android
-Uma PWA precisa ser servida por HTTPS (ou localhost). Abrir `index.html` diretamente como arquivo não habilita a instalação nem o Service Worker.
-
-1. Publique o conteúdo desta pasta em um serviço de hospedagem estática com HTTPS (por exemplo, GitHub Pages).
-2. Abra o endereço HTTPS no Google Chrome do Android.
-3. Toque em **Instalar** se aparecer no app, ou no menu ⋮ do Chrome e escolha **Instalar app** / **Adicionar à tela inicial**.
-4. Abra o ícone instalado. Depois da primeira carga, o app pode abrir offline.
-
-## Proteção dos dados
-Os registros ficam no armazenamento local do navegador/aplicativo. Eles não sincronizam automaticamente entre aparelhos. Exporte backups regularmente em **Backup** e guarde uma cópia fora do aparelho. Limpar dados do Chrome, desinstalar ou perder o aparelho pode apagar os dados locais.
-
-## Observações
-- Esta é uma primeira versão funcional de gestão local, não um APK nativo.
-- O lucro é estimado com base no custo unitário cadastrado e nas despesas lançadas.
-- O sistema não inclui login multiusuário ou sincronização em nuvem.
+IMPORTANTE
+- O aplicativo funciona offline depois de carregado e instalado.
+- Os dados ficam no armazenamento local do navegador/aparelho. Não há sincronização em nuvem.
+- Faça backup antes de trocar de aparelho, limpar dados do navegador ou reinstalar.
+- A cobrança abre o WhatsApp com a mensagem pronta; é necessário conferir e tocar em Enviar.
+- O lucro estimado considera o custo médio salvo no produto no momento da venda. Alterar o custo do produto depois não altera o custo histórico das vendas.
+- A compra de estoque reduz o caixa, mas não é despesa operacional; o custo é reconhecido nas vendas.
+- Esta versão é um sistema inicial completo, mas não substitui contabilidade fiscal.
