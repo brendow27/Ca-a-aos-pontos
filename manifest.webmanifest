@@ -1,0 +1,17 @@
+{
+  "name": "Caça aos Pontos",
+  "short_name": "Caça aos Pontos",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1712",
+  "theme_color": "#14251d",
+  "description": "Controle offline de vendas, estoque, clientes e finanças.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
