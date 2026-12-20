@@ -1,0 +1,18 @@
+CAÇA AOS PONTOS — APK ANDROID
+
+Para gerar o APK:
+1. Envie todos os arquivos e pastas deste pacote para a raiz do seu repositório GitHub.
+2. No GitHub, abra Actions.
+3. Abra “Gerar APK Android”.
+4. Toque em “Run workflow” e confirme.
+5. Espere a execução terminar com sucesso (verde).
+6. Na execução, vá até Artifacts e baixe “Caca-aos-Pontos-APK”.
+7. Extraia o ZIP e toque em app-debug.apk para instalar.
+
+Se o GitHub perguntar se deseja permitir Actions, permita.
+
+IMPORTANTE:
+- Faça backup do aplicativo antigo antes de migrar. Esta nova versão começa com banco de dados separado e não importa automaticamente os dados anteriores.
+- O app é offline. Cobrança WhatsApp exige internet e abre a mensagem para você conferir e enviar.
+- Backup e CSV são salvos em Downloads nos Androids recentes.
+- Os dados ficam no próprio aparelho. Guarde cópias de backup em outro local.
